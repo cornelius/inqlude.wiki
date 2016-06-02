@@ -28,3 +28,7 @@ You are creating a lot of charts in your application. You would like to have pro
 
 You are happily using qtrest for a hobby project. Now you also want to use it in a professional project and need to make sure that it's released as stable version. Check if there is a stable version of qtrest.
 
+## Interview
+
+* For what tasks of your work as Qt developers would you use Inqlude?
+* What's your general impression of Inqlude?
