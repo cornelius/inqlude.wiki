@@ -1,5 +1,7 @@
 This is the script for a mini usability test to get some input on the navigation of the Inqlude web site.
 
+Results are at [[Mini-Usability-Test-Results]]
+
 ## Introduction
 
 * Welcome
@@ -12,19 +14,19 @@ This is the script for a mini usability test to get some input on the navigation
 
 ## Tasks
 
-### Find a report generator
+### 1) Find a report generator
 
 Your applications needs to generate reports to generate printable reports of some data. Find a library which helps you with this.
 
-### Find a library to write data as a zip archive on Windows
+### 2) Find a library to write data as a zip archive on Windows
 
 Your application writes out data as zip archive on Linux. You want to provide the same functionality on Windows. Find a library which does that.
 
-### Find a chart library with professional support
+### 3) Find a chart library with professional support
 
 You are creating a lot of charts in your application. You would like to have professional support for your developers to help in case of problems. Find a charting library, where you can get paid support.
 
-### Find a stable version of qtrest
+### 4) Find a stable version of qtrest
 
 You are happily using qtrest for a hobby project. Now you also want to use it in a professional project and need to make sure that it's released as stable version. Check if there is a stable version of qtrest.
 
