@@ -67,3 +67,46 @@ User uses the search box for searching for "qtrest", clicks on the home page, lo
 * An own search instead of the Google search might give better results
 * Edit link is cool
 * Web site is straightforward, serves its purpose
+
+
+## User 3
+
+### Task 1
+
+User sees cutereport on the front page, clicks it, is happy
+
+### Task 2
+
+User searches for "zip", only gets an empty page (seems to be a bug). Then users tries alternative terms, "archive" doesn't give any usable results, because it's in the title of the page ("qt library archive"), so all pages are listed as result. User looks for criteria to search for, such as windows. After quite a bit of experimenting the user goes to scrolling through the front page and using browser search, finds quazip. The details page doesn't list Linux and the last update there is quite old, so user doesn't consider it further.
+
+### Task 3
+
+User knows kdchart, searches for it in the search field, empty results (bug again). Then the user uses browser search on the stable page, no results, then goes to the commercial page and finds it there.
+
+### Task 4
+
+Searching for qtrest with the search field, finds it. The details don't show stability or version. User then goes through the stable, development, and unreleased pages, and searches there with browser search to find that there is no stable version.
+
+### Interview
+
+#### Tasks
+
+* Search tool, although the user doesn't have confidence that the data is up to date, would probably check with Google.
+
+#### General comments
+
+* Not clear how the data is updated, how reliable it is
+* Most important information is there
+* Site looks ok on a phone, but is a bit small
+* Maybe it would help to have cmake flags listed for users to help how to use the library
+
+
+## Conclusion
+
+* Search is not reliable
+* Search results are not specific enough, having overview pages in there doesn't help
+* Some way to filter for specific attributes or tags would help with finding libraries
+* For using the browser search the different sections are inconvenient
+* Searching is the more heavily used approach to find libraries than browsing
+* Stability should be added as an attribute to the details page
+* Meta data needs to be updated in some cases
