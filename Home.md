@@ -1,5 +1,5 @@
 This is the Wiki home of Inqlude. It's used as a working ground for the community working on Inqlude as a tool and web site. Work related to maintaining library data is happening in the [inqlude-data](https://github.com/cornelius/inqlude-data) repo.
 
-We have a project to improve the navigation of Inqlude as part of Google's Summer of Code:
+## References
 
-* [[GSoC 2016]]
+* Report about [Nanduni's GSoC project 2016](https://community.kde.org/GSoC/2016/StatusReports/Nanduni)
